@@ -6,4 +6,4 @@ Gooreplacer 升级到 v4 版本后，之前的规则不在支持，v4 支持了 
 理论上老的规则可以较简单的迁移过来，如果有迁移的问题，欢迎去 [Q & A](https://github.com/jiacai2050/my-works/discussions/categories/q-a) 模块提问，我会尽力帮助大家。
 
 > [!TIP]
-> 新版本规则采用纯文本格式，这样一时开发方面，二时便于保存，细心的用户可能会发现 v3 版本中的规则在 localStorage 中是经过一定编码的，这就导致迁移时不是很方便，因此新版本直接用纯文本来做。
+> 新版本规则采用[纯文本格式](https://liujiacai.net/gooreplacer/rules)，这样一是开发方面，二是便于保存、备份，细心的用户可能会发现 v3 版本中的规则在 localStorage 中是经过一定编码的，这就导致迁移时不是很方便。
