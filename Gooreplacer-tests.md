@@ -1,6 +1,23 @@
 # 默认规则测试
 
-在浏览器地址栏中输入以下链接，如果能转到 lug.ustc.edu.cn 或 cdn.rawgit.com 相应的资源即说明替换成功。
+```bash
+||ajax.googleapis.com/,wildcard,redirect
+transform:host=ajax.loli.net
+
+||fonts.googleapis.com/,wildcard,redirect
+transform:host=fonts.loli.net
+
+||fonts.gstatic.com/,wildcard,redirect
+transform:host=gstatic.loli.net
+
+||secure.gravatar.com/,wildcard,redirect
+transform:host=gravatar.loli.net
+
+||www.google.com/recaptcha/,wildcard,redirect
+transform:host=recaptcha.net
+```
+
+在浏览器地址栏中输入以下链接，如果能转到 loli.net 相应的资源即说明替换成功。
 
 - https://ajax.googleapis.com/ajax/libs/jquery/1.8.1/jquery.min.js
 - https://storage.googleapis.com/io13/gcs_import/index.html
