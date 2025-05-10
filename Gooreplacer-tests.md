@@ -1,4 +1,4 @@
-# 默认规则测试
+# Default rules
 
 ```bash
 ||ajax.googleapis.com/,wildcard,redirect
